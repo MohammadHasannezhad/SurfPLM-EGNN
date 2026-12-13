@@ -1,0 +1,35 @@
+[
+  {
+    "case": "Case 1 (Test_60 Bound Showcase)",
+    "id": "2ehbA",
+    "L": 182,
+    "n_pos": 55,
+    "auroc": 96.46,
+    "auprc": 95.17,
+    "no3d_auroc": 72.53,
+    "delta_3d": 23.94,
+    "pdb_exported": true
+  },
+  {
+    "case": "Case 2 (UBtest_31 Unbound Showcase)",
+    "id": "1shuX",
+    "L": 181,
+    "n_pos": 24,
+    "auroc": 99.34,
+    "auprc": 96.26,
+    "no3d_auroc": 99.15,
+    "delta_3d": 0.19,
+    "pdb_exported": true
+  },
+  {
+    "case": "Case 3 (Test_60 Challenging Failure)",
+    "id": "3cqcA",
+    "L": 247,
+    "n_pos": 26,
+    "auroc": 63.63,
+    "auprc": 13.28,
+    "no3d_auroc": 52.05,
+    "delta_3d": 11.57,
+    "pdb_exported": true
+  }
+]

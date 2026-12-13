@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use SurfPLM-EGNN-Compact+ or its pre-trained checkpoint, please cite this work."
+type: software
+title: "SurfPLM-EGNN: Ultra-Lightweight E(3)-Invariant Protein Interface Prediction Without Multiple Sequence Alignments"
+authors:
+  - family-names: "Hasannezhad Soufyani"
+    given-names: "Mohammad"
+    email: "Mohammadhasannejad810@gmail.com"
+    affiliation: "Department of Computer Science, University of Tabriz, Tabriz, Iran"
+repository-code: "https://github.com/MohammadHasannezhad/SurfPLM-EGNN"
+license: MIT
+date-released: 2026-12-13
+keywords:
+  - protein-protein-interaction
+  - geometric-deep-learning
+  - e3-invariance
+  - protein-language-models
+  - esm-2
+  - alphafold2
+  - structural-bioinformatics

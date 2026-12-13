@@ -1,0 +1,28 @@
+# Large regeneratable embedding & structure caches (do not push >100 MB files)
+splits/
+pdb_cache/
+graphppis_pdb_cache/
+af2_pdb_cache/
+hf_cache/
+*.pt
+!checkpoints/surfplm_egnn_650m_compact_plus_5fold.pt
+
+# Temporary outputs & caches
+predictions_out/
+outputs/
+sifts_*_cache.json
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz

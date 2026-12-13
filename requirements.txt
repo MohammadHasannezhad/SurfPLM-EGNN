@@ -1,0 +1,13 @@
+# Core deep learning & ESM-2 backbone
+torch>=2.0.0
+transformers>=4.36.0
+safetensors>=0.4.0
+
+# Scientific computing & bioinformatics
+numpy>=1.24.0,<2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+biopython>=1.81
+
+# Plotting (optional, for reproducing figures)
+matplotlib>=3.7.0

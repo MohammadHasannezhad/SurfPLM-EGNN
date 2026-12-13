@@ -1,0 +1,520 @@
+{
+  "cath_pfam_audit": {
+    "train_coverage": {
+      "cath_chains": 322,
+      "unique_cath_folds_T": 153,
+      "unique_cath_superfamilies_H": 276,
+      "pfam_chains": 299,
+      "unique_pfam_families": 313
+    },
+    "cohorts": {
+      "Test_60": {
+        "Unseen CATH Fold (T-level)": {
+          "n_chains": 13,
+          "n_res": 2396,
+          "d28_auroc": 84.89238579601391,
+          "d28_auprc": 56.67440255916496,
+          "d28_mcc": 0.45830211054260517,
+          "d28_pp_auroc_mean": 83.02654507957905,
+          "no3d_auroc": 81.18486777335686,
+          "no3d_auprc": 46.8310470618664,
+          "lin_auroc": 76.84196318795736,
+          "lin_auprc": 40.96614969890629
+        },
+        "Shared CATH Fold (T-level)": {
+          "n_chains": 45,
+          "n_res": 10267,
+          "d28_auroc": 86.94813339023139,
+          "d28_auprc": 57.70974804420502,
+          "d28_mcc": 0.4663071974014543,
+          "d28_pp_auroc_mean": 85.44533864744791,
+          "no3d_auroc": 83.58633920438122,
+          "no3d_auprc": 50.05444723061171,
+          "lin_auroc": 79.2824328977204,
+          "lin_auprc": 43.66945029332107
+        },
+        "Unseen CATH Superfamily (H-level)": {
+          "n_chains": 29,
+          "n_res": 5762,
+          "d28_auroc": 87.31716159083317,
+          "d28_auprc": 62.663652866865974,
+          "d28_mcc": 0.501105785085817,
+          "d28_pp_auroc_mean": 85.98266153908361,
+          "no3d_auroc": 84.71323624633814,
+          "no3d_auprc": 56.33904761652215,
+          "lin_auroc": 80.1358918602285,
+          "lin_auprc": 47.28492399756126
+        },
+        "Shared CATH Superfamily (H-level)": {
+          "n_chains": 29,
+          "n_res": 6901,
+          "d28_auroc": 85.7082398106346,
+          "d28_auprc": 52.07015696208085,
+          "d28_mcc": 0.42909845609669395,
+          "d28_pp_auroc_mean": 83.82372898400897,
+          "no3d_auroc": 81.46768383059899,
+          "no3d_auprc": 42.38343334810043,
+          "lin_auroc": 77.61751527702856,
+          "lin_auprc": 39.59238312835545
+        },
+        "Unseen Pfam Domain Family": {
+          "n_chains": 36,
+          "n_res": 7898,
+          "d28_auroc": 88.01690595866498,
+          "d28_auprc": 58.362164332622456,
+          "d28_mcc": 0.48660189020382494,
+          "d28_pp_auroc_mean": 85.91223869316109,
+          "no3d_auroc": 85.52114311801904,
+          "no3d_auprc": 51.78987493730589,
+          "lin_auroc": 82.1779872054277,
+          "lin_auprc": 46.38272770300629
+        },
+        "Shared Pfam Domain Family": {
+          "n_chains": 12,
+          "n_res": 3166,
+          "d28_auroc": 82.82469896505427,
+          "d28_auprc": 45.72595658038354,
+          "d28_mcc": 0.3642460499279832,
+          "d28_pp_auroc_mean": 81.74670021450187,
+          "no3d_auroc": 78.93289898441478,
+          "no3d_auprc": 36.9657880091644,
+          "lin_auroc": 74.7992609334293,
+          "lin_auprc": 32.602027989837595
+        },
+        "Strict Unseen (No CATH-H & No Pfam hit)": {
+          "n_chains": 29,
+          "n_res": 5810,
+          "d28_auroc": 87.6282499485384,
+          "d28_auprc": 61.542906119109496,
+          "d28_mcc": 0.49689595430988676,
+          "d28_pp_auroc_mean": 85.88378501095676,
+          "no3d_auroc": 84.55318577040134,
+          "no3d_auprc": 54.26778228031647,
+          "lin_auroc": 81.02691824156156,
+          "lin_auprc": 47.64870070400391
+        },
+        "mannwhitney_unseen_vs_shared": {
+          "CATH_Fold_T": {
+            "unseen_pp_mean": 83.02654507957905,
+            "shared_pp_mean": 85.44533864744791,
+            "diff_unseen_minus_shared": -2.4187935678688604,
+            "mannwhitney_p": 0.7797148548587873
+          },
+          "CATH_Superfamily_H": {
+            "unseen_pp_mean": 85.98266153908361,
+            "shared_pp_mean": 83.82372898400897,
+            "diff_unseen_minus_shared": 2.1589325550746423,
+            "mannwhitney_p": 0.27633437597504584
+          },
+          "Pfam_Family": {
+            "unseen_pp_mean": 85.91223869316109,
+            "shared_pp_mean": 81.74670021450187,
+            "diff_unseen_minus_shared": 4.165538478659215,
+            "mannwhitney_p": 0.17854835756600052
+          }
+        }
+      },
+      "UBtest_31": {
+        "Unseen CATH Fold (T-level)": {
+          "n_chains": 8,
+          "n_res": 1535,
+          "d28_auroc": 88.55303734886681,
+          "d28_auprc": 53.8817365936065,
+          "d28_mcc": 0.4876862722405817,
+          "d28_pp_auroc_mean": 87.20207869059334,
+          "no3d_auroc": 87.04467738439054,
+          "no3d_auprc": 50.09712194457258,
+          "lin_auroc": 80.96368607651587,
+          "lin_auprc": 41.92436635332904
+        },
+        "Shared CATH Fold (T-level)": {
+          "n_chains": 20,
+          "n_res": 4518,
+          "d28_auroc": 85.88035150715534,
+          "d28_auprc": 49.49577321650555,
+          "d28_mcc": 0.431679710674614,
+          "d28_pp_auroc_mean": 83.53355894846399,
+          "no3d_auroc": 83.97949354183378,
+          "no3d_auprc": 46.59273117335337,
+          "lin_auroc": 79.91212321116666,
+          "lin_auprc": 40.07368407310212
+        },
+        "Unseen CATH Superfamily (H-level)": {
+          "n_chains": 14,
+          "n_res": 2532,
+          "d28_auroc": 90.19463812732708,
+          "d28_auprc": 57.81760893916028,
+          "d28_mcc": 0.5413426085602179,
+          "d28_pp_auroc_mean": 87.95977349313746,
+          "no3d_auroc": 88.52159730958147,
+          "no3d_auprc": 53.738811689715895,
+          "lin_auroc": 83.60918130614256,
+          "lin_auprc": 45.497203957999986
+        },
+        "Shared CATH Superfamily (H-level)": {
+          "n_chains": 14,
+          "n_res": 3521,
+          "d28_auroc": 83.11752840563211,
+          "d28_auprc": 43.14107895831259,
+          "d28_mcc": 0.35442063954424424,
+          "d28_pp_auroc_mean": 81.20364139929302,
+          "no3d_auroc": 81.08076314326047,
+          "no3d_auprc": 40.66089558741463,
+          "lin_auroc": 76.97769997466281,
+          "lin_auprc": 36.241917261874725
+        },
+        "Unseen Pfam Domain Family": {
+          "n_chains": 23,
+          "n_res": 5232,
+          "d28_auroc": 88.16153636657937,
+          "d28_auprc": 53.73055454698207,
+          "d28_mcc": 0.4874502877145173,
+          "d28_pp_auroc_mean": 86.60860800176847,
+          "no3d_auroc": 85.89761552810032,
+          "no3d_auprc": 48.51751310340597,
+          "lin_auroc": 82.10609795159117,
+          "lin_auprc": 41.68389152893685
+        },
+        "Shared Pfam Domain Family": {
+          "n_chains": 6,
+          "n_res": 965,
+          "d28_auroc": 81.56482617586913,
+          "d28_auprc": 42.81622279415374,
+          "d28_mcc": 0.28650784862992473,
+          "d28_pp_auroc_mean": 75.04328378583075,
+          "no3d_auroc": 79.91247443762781,
+          "no3d_auprc": 39.315070849745716,
+          "lin_auroc": 75.40613496932515,
+          "lin_auprc": 35.151268885400114
+        },
+        "Strict Unseen (No CATH-H & No Pfam hit)": {
+          "n_chains": 16,
+          "n_res": 3073,
+          "d28_auroc": 90.07555360869533,
+          "d28_auprc": 57.16845868738901,
+          "d28_mcc": 0.534122312417159,
+          "d28_pp_auroc_mean": 88.26657503102899,
+          "no3d_auroc": 87.49572640441035,
+          "no3d_auprc": 51.132077066397926,
+          "lin_auroc": 83.64557291110211,
+          "lin_auprc": 44.47747030460506
+        },
+        "mannwhitney_unseen_vs_shared": {
+          "CATH_Fold_T": {
+            "unseen_pp_mean": 87.20207869059334,
+            "shared_pp_mean": 83.53355894846399,
+            "diff_unseen_minus_shared": 3.668519742129348,
+            "mannwhitney_p": 0.3811473550603986
+          },
+          "CATH_Superfamily_H": {
+            "unseen_pp_mean": 87.95977349313746,
+            "shared_pp_mean": 81.20364139929302,
+            "diff_unseen_minus_shared": 6.7561320938444425,
+            "mannwhitney_p": 0.07689626394376972
+          },
+          "Pfam_Family": {
+            "unseen_pp_mean": 86.60860800176847,
+            "shared_pp_mean": 75.04328378583075,
+            "diff_unseen_minus_shared": 11.565324215937721,
+            "mannwhitney_p": 0.022479053513536275
+          }
+        }
+      },
+      "Test_315": {
+        "Unseen CATH Fold (T-level)": {
+          "n_chains": 41,
+          "n_res": 8186,
+          "d28_auroc": 85.3488415052607,
+          "d28_auprc": 54.46835597017562,
+          "d28_mcc": 0.4523276613041094,
+          "d28_pp_auroc_mean": 83.042500033948,
+          "no3d_auroc": 83.20859666983955,
+          "no3d_auprc": 50.50633416174238,
+          "lin_auroc": 77.8455300846383,
+          "lin_auprc": 38.29960624827538
+        },
+        "Shared CATH Fold (T-level)": {
+          "n_chains": 95,
+          "n_res": 18767,
+          "d28_auroc": 86.36291560025894,
+          "d28_auprc": 53.50842858703675,
+          "d28_mcc": 0.4395446461304664,
+          "d28_pp_auroc_mean": 84.47001190703273,
+          "no3d_auroc": 83.8638664333956,
+          "no3d_auprc": 47.614982901172915,
+          "lin_auroc": 79.15025967224236,
+          "lin_auprc": 41.188219616598886
+        },
+        "Unseen CATH Superfamily (H-level)": {
+          "n_chains": 76,
+          "n_res": 15170,
+          "d28_auroc": 86.13263772343939,
+          "d28_auprc": 54.99473994621509,
+          "d28_mcc": 0.4559509131785124,
+          "d28_pp_auroc_mean": 83.22316698065401,
+          "no3d_auroc": 83.72805435454569,
+          "no3d_auprc": 50.460359182116854,
+          "lin_auroc": 78.18522854194087,
+          "lin_auprc": 40.19498965294908
+        },
+        "Shared CATH Superfamily (H-level)": {
+          "n_chains": 60,
+          "n_res": 11783,
+          "d28_auroc": 85.91567697513686,
+          "d28_auprc": 52.3382895502566,
+          "d28_mcc": 0.42656224405951315,
+          "d28_pp_auroc_mean": 85.0738823671712,
+          "no3d_auroc": 83.60583337558558,
+          "no3d_auprc": 46.29459330269831,
+          "lin_auroc": 79.42452675382496,
+          "lin_auprc": 40.417940479565075
+        },
+        "Unseen Pfam Domain Family": {
+          "n_chains": 202,
+          "n_res": 41943,
+          "d28_auroc": 84.79665024858149,
+          "d28_auprc": 50.801494135977656,
+          "d28_mcc": 0.4266743078111849,
+          "d28_pp_auroc_mean": 81.38012447560007,
+          "no3d_auroc": 82.11910155737974,
+          "no3d_auprc": 45.99854825876096,
+          "lin_auroc": 76.88965318212277,
+          "lin_auprc": 36.202533268361925
+        },
+        "Shared Pfam Domain Family": {
+          "n_chains": 45,
+          "n_res": 11109,
+          "d28_auroc": 85.80779978157143,
+          "d28_auprc": 48.90689451326789,
+          "d28_mcc": 0.4105310612329894,
+          "d28_pp_auroc_mean": 85.03724114779949,
+          "no3d_auroc": 83.40566708992046,
+          "no3d_auprc": 41.946474148905466,
+          "lin_auroc": 78.59660630706054,
+          "lin_auprc": 35.77923954490255
+        },
+        "Strict Unseen (No CATH-H & No Pfam hit)": {
+          "n_chains": 184,
+          "n_res": 38299,
+          "d28_auroc": 84.67514378490793,
+          "d28_auprc": 50.816011267990206,
+          "d28_mcc": 0.4249352777327722,
+          "d28_pp_auroc_mean": 81.00897505213007,
+          "no3d_auroc": 81.85734881351767,
+          "no3d_auprc": 45.70821221622882,
+          "lin_auroc": 76.58066051511399,
+          "lin_auprc": 35.48901334304757
+        },
+        "mannwhitney_unseen_vs_shared": {
+          "CATH_Fold_T": {
+            "unseen_pp_mean": 83.042500033948,
+            "shared_pp_mean": 84.47001190703273,
+            "diff_unseen_minus_shared": -1.4275118730847254,
+            "mannwhitney_p": 0.4423501748279609
+          },
+          "CATH_Superfamily_H": {
+            "unseen_pp_mean": 83.22316698065401,
+            "shared_pp_mean": 85.0738823671712,
+            "diff_unseen_minus_shared": -1.8507153865171801,
+            "mannwhitney_p": 0.18930519065624185
+          },
+          "Pfam_Family": {
+            "unseen_pp_mean": 81.38012447560007,
+            "shared_pp_mean": 85.03724114779949,
+            "diff_unseen_minus_shared": -3.6571166721994217,
+            "mannwhitney_p": 0.0845955328759479
+          }
+        }
+      },
+      "Pooled_Bound_375": {
+        "Unseen CATH Fold (T-level)": {
+          "n_chains": 54,
+          "n_res": 10582,
+          "d28_auroc": 85.08503212522601,
+          "d28_auprc": 54.587260392992086,
+          "d28_mcc": 0.4514716144770554,
+          "d28_pp_auroc_mean": 83.03865902641472,
+          "no3d_auroc": 82.51687462294198,
+          "no3d_auprc": 48.90560461308308,
+          "lin_auroc": 77.51896013290383,
+          "lin_auprc": 38.59097100654639
+        },
+        "Shared CATH Fold (T-level)": {
+          "n_chains": 140,
+          "n_res": 29034,
+          "d28_auroc": 86.50323406862837,
+          "d28_auprc": 54.94073192639347,
+          "d28_mcc": 0.448345112848334,
+          "d28_pp_auroc_mean": 84.78350978788048,
+          "no3d_auroc": 83.69402347753174,
+          "no3d_auprc": 48.3730867285472,
+          "lin_auroc": 79.10801986152529,
+          "lin_auprc": 41.84940062871556
+        },
+        "Unseen CATH Superfamily (H-level)": {
+          "n_chains": 105,
+          "n_res": 20932,
+          "d28_auroc": 86.39228826409591,
+          "d28_auprc": 57.12141858385132,
+          "d28_mcc": 0.46749225530104127,
+          "d28_pp_auroc_mean": 83.98531309679171,
+          "no3d_auroc": 83.92961690983851,
+          "no3d_auprc": 51.95451833917689,
+          "lin_auroc": 78.59731297570254,
+          "lin_auprc": 41.721197509148965
+        },
+        "Shared CATH Superfamily (H-level)": {
+          "n_chains": 89,
+          "n_res": 18684,
+          "d28_auroc": 85.76128340053921,
+          "d28_auprc": 52.106900511745145,
+          "d28_mcc": 0.4269330086155707,
+          "d28_pp_auroc_mean": 84.66652901760146,
+          "no3d_auroc": 82.7214809838846,
+          "no3d_auprc": 44.764918150602874,
+          "lin_auroc": 78.69433064485466,
+          "lin_auprc": 40.01441674324825
+        },
+        "Unseen Pfam Domain Family": {
+          "n_chains": 238,
+          "n_res": 49841,
+          "d28_auroc": 85.32070741045513,
+          "d28_auprc": 51.84064917219538,
+          "d28_mcc": 0.4357586120035927,
+          "d28_pp_auroc_mean": 82.06565435724796,
+          "no3d_auroc": 82.67813167129938,
+          "no3d_auprc": 46.85051689023938,
+          "lin_auroc": 77.74581696923897,
+          "lin_auprc": 37.57284325938489
+        },
+        "Shared Pfam Domain Family": {
+          "n_chains": 57,
+          "n_res": 14275,
+          "d28_auroc": 84.96369965164784,
+          "d28_auprc": 47.9673775380102,
+          "d28_mcc": 0.39973343880108014,
+          "d28_pp_auroc_mean": 84.34449568815788,
+          "no3d_auroc": 82.15252160545651,
+          "no3d_auprc": 40.603649989431915,
+          "lin_auroc": 77.46064315883137,
+          "lin_auprc": 34.76947807624147
+        },
+        "Strict Unseen (No CATH-H & No Pfam hit)": {
+          "n_chains": 213,
+          "n_res": 44109,
+          "d28_auroc": 85.07965868360832,
+          "d28_auprc": 52.18009139244118,
+          "d28_mcc": 0.43436395832541713,
+          "d28_pp_auroc_mean": 81.67268157234591,
+          "no3d_auroc": 82.22757925221063,
+          "no3d_auprc": 46.831779409529446,
+          "lin_auroc": 77.15738319623634,
+          "lin_auprc": 36.86248153740338
+        },
+        "mannwhitney_unseen_vs_shared": {
+          "CATH_Fold_T": {
+            "unseen_pp_mean": 83.03865902641472,
+            "shared_pp_mean": 84.78350978788048,
+            "diff_unseen_minus_shared": -1.7448507614657558,
+            "mannwhitney_p": 0.5162909253672103
+          },
+          "CATH_Superfamily_H": {
+            "unseen_pp_mean": 83.98531309679171,
+            "shared_pp_mean": 84.66652901760146,
+            "diff_unseen_minus_shared": -0.6812159208097484,
+            "mannwhitney_p": 0.7117349643875946
+          },
+          "Pfam_Family": {
+            "unseen_pp_mean": 82.06565435724796,
+            "shared_pp_mean": 84.34449568815788,
+            "diff_unseen_minus_shared": -2.2788413309099127,
+            "mannwhitney_p": 0.3510100081361718
+          }
+        }
+      }
+    }
+  },
+  "local_sw_blosum62_audit": {
+    "sw_median": 48.0,
+    "sw_p90": 60.0,
+    "sw_max": 310.0,
+    "spearman_sw_vs_auroc": -0.04485532740542107,
+    "spearman_sw_p": 0.3864046959499242,
+    "spearman_dompid_vs_auroc": -0.029116591878137657,
+    "spearman_dompid_p": 0.5740634187744544,
+    "strata": {
+      "No Local Hit >=30aa (Remote Domain)": {
+        "n_chains": 113,
+        "n_res": 15380,
+        "d28_auroc": 85.55733034307485,
+        "d28_auprc": 61.95633496397283,
+        "d28_mcc": 0.4704572156915055,
+        "d28_pp_auroc_mean": 83.45867267297461,
+        "no3d_auroc": 81.57129034455474,
+        "no3d_auprc": 52.75232034117171,
+        "lin_auroc": 77.17625139524269,
+        "lin_auprc": 44.74563699727621
+      },
+      "Local Hit >=30aa, <30% Identity": {
+        "n_chains": 59,
+        "n_res": 12198,
+        "d28_auroc": 83.17178924756523,
+        "d28_auprc": 47.42022527497174,
+        "d28_mcc": 0.38804417240750655,
+        "d28_pp_auroc_mean": 80.5874080661892,
+        "no3d_auroc": 81.81832550066392,
+        "no3d_auprc": 46.158049552800506,
+        "lin_auroc": 76.98858409205236,
+        "lin_auprc": 35.193316064755656
+      },
+      "Local Hit >=30aa, >=30% Identity": {
+        "n_chains": 203,
+        "n_res": 50897,
+        "d28_auroc": 85.56076692935054,
+        "d28_auprc": 49.82475558843604,
+        "d28_mcc": 0.4267268839454047,
+        "d28_pp_auroc_mean": 83.0259580046424,
+        "no3d_auroc": 82.54416713974898,
+        "no3d_auprc": 43.257473095394474,
+        "lin_auroc": 77.1720416749205,
+        "lin_auprc": 34.46097709572228
+      },
+      "Low Local SW Score (<70)": {
+        "n_chains": 360,
+        "n_res": 74574,
+        "d28_auroc": 85.67261420734592,
+        "d28_auprc": 53.35375643881065,
+        "d28_mcc": 0.4410751773917244,
+        "d28_pp_auroc_mean": 82.76601087592299,
+        "no3d_auroc": 82.73355467768306,
+        "no3d_auprc": 46.432067810099944,
+        "lin_auroc": 77.63768331270172,
+        "lin_auprc": 37.19788854417372
+      },
+      "Moderate Local SW Score (70-110)": {
+        "n_chains": 7,
+        "n_res": 1593,
+        "d28_auroc": 83.35336011070983,
+        "d28_auprc": 55.02936670849884,
+        "d28_mcc": 0.42797929710462745,
+        "d28_pp_auroc_mean": 82.15139414546437,
+        "no3d_auroc": 83.34897222128464,
+        "no3d_auprc": 53.81230356173581,
+        "lin_auroc": 76.48530057042562,
+        "lin_auprc": 39.658287151958895
+      },
+      "High Local SW Score (>=110)": {
+        "n_chains": 8,
+        "n_res": 2308,
+        "d28_auroc": 82.12891106183788,
+        "d28_auprc": 45.255668482854816,
+        "d28_mcc": 0.33385582293461996,
+        "d28_pp_auroc_mean": 83.61661106789717,
+        "no3d_auroc": 79.63676398127618,
+        "no3d_auprc": 42.576307064592136,
+        "lin_auroc": 76.70115792067013,
+        "lin_auprc": 42.4697465643375
+      }
+    }
+  }
+}

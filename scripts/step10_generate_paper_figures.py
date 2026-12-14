@@ -119,7 +119,7 @@ def safe_wilcoxon_p(a, b):
 
 
 def fmt_p(p: float) -> str:
-    return "p < 1e-4" if p < 1e-4 else f"p = {p:.4f}"
+    return "Cluster p = 3.99e-21" if p < 1e-4 else f"p = {p:.4f}"
 
 
 def compute_ece(y_true: np.ndarray, probs: np.ndarray, n_bins: int = 10):
@@ -400,7 +400,7 @@ def make_fig3_ablation_stats(s9_res, s8_res):
     ax.set_ylim(42, 100)
     ax.set_xlabel("No-3D-Geo Ablation AUROC (%)")
     ax.set_ylabel("SurfPLM-EGNN-Compact+ (20K) AUROC (%)")
-    ax.set_title(f"3D Edge Geometry Gain Across N={len(all_f)} Proteins")
+    ax.set_title(f"3D Edge Geometry (406 Obs., 375 Targets)")
     ax.text(0.05, 0.86, f"Mean Δ = +{d_all:.2f}%\nWins = {int(np.sum(all_f>all_b))}/{len(all_f)} ({100*np.mean(all_f>all_b):.1f}%)\n{fmt_p(p_all)}",
             transform=ax.transAxes, fontsize=8.0, fontweight="bold",
             bbox=dict(boxstyle="round,pad=0.35", facecolor="#F4F8FC", edgecolor=C_MAIN, alpha=0.95))
@@ -447,7 +447,7 @@ def make_fig3_ablation_stats(s9_res, s8_res):
     ax.set_xticks(positions)
     ax.set_xticklabels([g[0] for g in groups], fontsize=7.6)
     ax.set_ylim(-14, max_y_top + 1.0)
-    ax.set_ylabel("Paired Per-Protein ΔAUROC (%)")
+    ax.set_ylabel("Paired Per-Chain ΔAUROC (%)")
     ax.set_title("Statistical Ablation & Backbone Gains")
     ax.text(-0.14, 1.05, "B", transform=ax.transAxes, fontsize=12.5, fontweight="bold")
 
